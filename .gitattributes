@@ -1,4 +1,4 @@
 *.sql linguist-language=SQL
 *.sql linguist-detectable=true
-lab03/*.sql linguist-language=SQL
-lab03/*.sql linguist-detectable=true
+sql-challenge-03/*.sql linguist-language=SQL
+sql-challenge-03/*.sql linguist-detectable=true
